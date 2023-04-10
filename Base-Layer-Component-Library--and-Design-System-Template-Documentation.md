@@ -1,4 +1,4 @@
-# Base Layer Design System Documentation
+# Component library and Design System tooling for Nuxt and TailwindCSS
 
 This repository provides a series of tools, configurations, and components for developing a Design System for your [Nuxt](https://nuxt.com) project. 
 
